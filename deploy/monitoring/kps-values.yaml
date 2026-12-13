@@ -66,7 +66,7 @@ prometheusOperator:
 prometheus:
   prometheusSpec:
     # Links in alerts and the UI (ALB host, admin_cidrs only).
-    externalUrl: https://prometheus.CHANGE-ME   # CHANGE-ME: your domain
+    externalUrl: https://prometheus.prudhvi.store   # CHANGE-ME: your domain
 
     scrapeInterval: 15s # course standard; the chart default is 30s
     evaluationInterval: 15s
@@ -107,7 +107,7 @@ prometheus:
 # ---- Alertmanager
 alertmanager:
   alertmanagerSpec:
-    externalUrl: https://alertmanager.CHANGE-ME   # CHANGE-ME: your domain
+    externalUrl: https://alertmanager.prudhvi.store   # CHANGE-ME: your domain
     # Secret alertmanager-secrets (keys slack-webhook-url, smtp-password) from
     # deploy/secrets/monitoring-alertmanager-secrets.yaml, mounted at
     # /etc/alertmanager/secrets/alertmanager-secrets/.
@@ -180,7 +180,7 @@ grafana:
   grafana.ini:
     server:
       # correct redirects behind the ALB
-      root_url: https://grafana.CHANGE-ME   # CHANGE-ME: your domain
+      root_url: https://grafana.prudhvi.store   # CHANGE-ME: your domain
     analytics:
       reporting_enabled: false
 
