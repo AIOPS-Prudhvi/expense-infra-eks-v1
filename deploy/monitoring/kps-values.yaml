@@ -157,10 +157,10 @@ alertmanager:
         email_configs:
           # Sent through Gmail: from = the Gmail account whose app password is smtp-password
           # in deploy/secrets/monitoring-alertmanager-secrets.yaml; it also logs in (auth_username).
-          - to: CHANGE-ME                   # CHANGE-ME: alert recipient
-            from: CHANGE-ME                 # CHANGE-ME: Gmail account of the app password
+          - to: jamithireddyprudhvi324@gmail.com                   # CHANGE-ME: alert recipient
+            from: jamithireddyprudhvi9395@gmail.com                 # CHANGE-ME: Gmail account of the app password
             smarthost: smtp.gmail.com:587
-            auth_username: CHANGE-ME        # CHANGE-ME: same as from
+            auth_username: jamithireddyprudhvi9395@gmail.com        # CHANGE-ME: same as from
             auth_password_file: /etc/alertmanager/secrets/alertmanager-secrets/smtp-password
             send_resolved: true
     inhibit_rules:
